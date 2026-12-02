@@ -10,6 +10,9 @@ AWS Lambda to validate a [Bagit](https://www.ietf.org/rfc/rfc8493.txt) bag store
 - To run unit tests: `make test`
 - To lint the repo: `make lint`
 
+## Manual testing
+Follow these instructions whenever manual testing needed after a spec alignment or other significant code updates: [s3-bagit-validator manual testing](https://mitlibraries.atlassian.net/wiki/spaces/IN/pages/5914984495/s3-bagit-validator#Manual-Testing)
+
 ### Running Locally with Docker
 
 See [instructions for running via AWS SAM CLI here](tests/sam/README.md).
